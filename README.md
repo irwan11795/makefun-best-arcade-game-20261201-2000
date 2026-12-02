@@ -9,7 +9,7 @@ named twist: **SHIFT → NITRO.** Rev on the line and launch on green
 (a perfect launch is +500), then shift gears 1–5 inside the shift light —
 every perfect shift charges the nitro meter — and burn it with SPACE for
 ×1.8 acceleration and ×1.25 top speed. YOU #31 (red coupe) against AZURA
-#22 (blue wagon), nose to nose for 402 metres.
+#22 (blue MPV), nose to nose for 402 metres.
 
 Presentation is screenshot-first: big detailed side-view cars with gradient
 bodies, glass reflections, 5-spoke wheels that turn with the road, spoilers
